@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Administrasi Sistem Jaringan XII TKJ A</title>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial,Fantasy, sans-serif;
+      line-height: 1.6;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #FF1493;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #FF69B4;
+      margin-bottom: 20px;
+    }
+
+    .profile-pic {
+      width: 200px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      border-radius: 450px;
+    }
+
+    .info li {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+
+    .content-img {
+      width: 200%;
+      height: auto;
+      max-width: 700px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color: #FF69B4;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 40px;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Administrasi Sistem Jaringan XII TKJ A</h1>
+    <nav>
+      <ul>
+        <li><a href="#identitas">Identitas</a></li>
+        <li><a href="#controlpanel">Control Panel Hosting</a></li>
+        <li><a href="#pengantar">Pengantar Hosting</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <section id="identitas">
+      <h2>Identitas Pribadi</h2>
+      <img src="pp.jpg" alt="identitas" class="profile-pic">
+      <ul class="info">
+        <li><strong>Nama:</strong> Nanda Tanita A</li>
+        <li><strong>Alamat:</strong> jL.Pulo jaya</li>
+        <li><strong>Cita-cita:</strong> Menjadi pembisnis</li>
+        <li><strong>Hobi:</strong> Nyanyi,Masak,Olahraga</li>
+      </ul>
+    </section>
+
+    <section id="controlpanel">
+      <h2>Rangkuman Materi: Control Panel Hosting</h2>
+      <p>
+        Control panel hosting adalah antarmuka grafis berbasis web yang disediakan oleh penyedia hosting untuk memungkinkan pengguna mengelola website, server, email, database, dan aspek lain dari akun hosting mereka tanpa memerlukan keahlian teknis mendalam. Dengan panel ini, pengguna dapat dengan mudah melakukan tugas seperti unggah file, membuat akun email, mengelola database, dan memantau sumber daya hosting mereka. Berikut fitur-fiturnya: 
+      </p>
+      <ul>
+        <li>Mengelola file (File Manager)</li>
+        <li>Mengelola database (MySQL)</li>
+        <li>Menambahkan domain & subdomain</li>
+        <li>Mengelola email</li>
+      </ul>
+      <img src="control panel.jpg" alt="contoh gambar control panel" class="content-img">
+    </section>
+
+    <section id="pengantar">
+      <h2>Rangkuman Materi: Pengantar Hosting</h2>
+      <p>
+        pengantar hosting mencakup pengertiannya sebagai layanan penyimpanan data situs web di server agar dapat diakses secara online, fungsi utamanya untuk menyimpan berbagai file seperti HTML, gambar, dan video, analogi dasarnya (seperti tanah bagi rumah), serta fitur-fitur penting yang perlu diperhatikan seperti ruang disk, bandwidth, dan akun email
+      </p>
+      <ul>
+        <li><strong>Jenis hosting:</strong> Shared Hosting, VPS, Dedicated Hosting</li>
+        <li><strong>Komponen:</strong> Server, Storage, Bandwidth</li>
+        <li><strong>Contoh penyedia:</strong> Niagahoster, Hostinger, Rumahweb</li>
+      </ul>
+      <img src="pengantar hosting.jpg" alt="contoh gambar pengantar hosting" class="content-img">
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 NANDA XII TKJ A</p>
+  </footer>
+</body>
+</html>
